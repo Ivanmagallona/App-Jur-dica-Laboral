@@ -100,13 +100,13 @@ La originalidad del producto no depende de una sola función aislada, sino de la
 
 A lo largo del desarrollo del proyecto, los requisitos funcionales y no funcionales evolucionaron de forma iterativa en tres etapas principales: una especificación inicial derivada de la encuesta de análisis (20 al 30 de septiembre de 2026), un refinamiento orientado a precisión, verificabilidad y manejo de excepciones (25 al 26 de octubre de 2026), y una consolidación final (27 al 29 de noviembre de 2026) nutrida por la retroalimentación de las pruebas con usuarios reales. En el siguiente documento se detalla paso a paso la evolución completa de los requisitos funcionales y no funcionales hasta su estado definitivo:
 
-- **Documento completo:** [Evolución de requisitos.docx](./Evoluci%C3%B3n%20de%20requisitos.docx)
+- **Documento completo:** [Evolución de requisitos.docx](https://github.com/Ivanmagallona/App-Jur-dica-Laboral/blob/main/Tercera%20Entrega/Evolución%20de%20requisitos.pdf)
 
 ### 5.2. Evolución de historias de usuario y casos de uso
 
 De manera paralela al refinamiento de requisitos, las historias de usuario y los casos de uso maduraron desde definiciones breves iniciales (3 historias de usuario y 2 casos de uso básicos) hasta un conjunto estructurado de 5 historias de usuario con criterios de aceptación y manejo explícito de excepciones, junto con un caso de uso general que engloba los 6 flujos principales del sistema (`UC-01` a `UC-06`). A continuación se puede consultar el documento que registra dicha evolución:
 
-- **Documento completo:** [Evolución de historias de usuario y casos de uso.docx](./Evoluci%C3%B3n%20de%20historias%20de%20usuario%20y%20casos%20de%20uso.docx)
+- **Documento completo:** [Evolución de historias de usuario y casos de uso.docx](https://github.com/Ivanmagallona/App-Jur-dica-Laboral/blob/main/Tercera%20Entrega/Evolución%20de%20historias%20de%20usuario%20y%20casos%20de%20uso.pdf)
 
 ---
 
@@ -116,8 +116,8 @@ El diseño de la interfaz de **App Jurídica Laboral** se construyó y perfeccio
 
 En los siguientes documentos se detallan tanto la evolución visual mapeada contra cada requisito como los *prompts* exactos utilizados en cada etapa:
 
-- **Evolución visual y trazabilidad con requisitos:** [Evolución del diseño.docx](./Evoluci%C3%B3n%20del%20dise%C3%B1o.docx)
-- **Historial completo de prompts utilizados:** [Prompt.docx](./Prompt.docx)
+- **Evolución visual y trazabilidad con requisitos:** [Evolución del diseño.docx](https://github.com/Ivanmagallona/App-Jur-dica-Laboral/blob/main/Tercera%20Entrega/Evolución%20del%20diseño.pdf)
+- **Historial completo de prompts utilizados:** [Prompt.docx](https://github.com/Ivanmagallona/App-Jur-dica-Laboral/blob/main/Tercera%20Entrega/Prompt.pdf)
 
 ---
 
@@ -127,7 +127,7 @@ Con el propósito de validar tanto el comportamiento técnico como la usabilidad
 
 A partir de los resultados obtenidos se identificaron áreas clave de mejora —como simplificar tecnicismos legales, mejorar la claridad de los plazos de prescripción, resaltar el acceso a los módulos desde el inicio, optimizar el contraste de colores, agrandar elementos interactivos y agilizar la navegación móvil—, las cuales motivaron directamente los ajustes del diseño y requisitos finales.
 
-- **Documento de pruebas e instrumento completo:** [Pruebas informales.docx](./Pruebas%20informales.docx)
+- **Documento de pruebas e instrumento completo:** [Pruebas informales.docx](https://github.com/Ivanmagallona/App-Jur-dica-Laboral/blob/main/Tercera%20Entrega/Pruebas%20informales.pdf)
 - **Formulario de evaluación aplicado:** [Ver Google Forms de pruebas](https://docs.google.com/forms/d/e/1FAIpQLSfcFrHrATP0XqKT4FJd0Deoklghmrvq9mCwn5Y37k0OSy9zbw/viewform?usp=publish-editor)
 - **Desglose de respuestas obtenidas:** [Ver hoja de resultados en Google Sheets](https://docs.google.com/spreadsheets/d/1i0vQ9oxuS2GL0gJ7IIpb7O_f3IUUi4jFH-60mfyVV3k/edit?usp=sharing)
 
@@ -294,7 +294,7 @@ Registro audiovisual del avance y evolución del proyecto a lo largo de las tres
 
 El desarrollo del proyecto se estructuró bajo un enfoque de **cascada con retroalimentación por entregas**, transitando de forma ordenada por análisis del problema, ingeniería de requisitos, diseño, construcción, pruebas informales y despliegue. La evolución organizativa del equipo a través de las tres entregas —incluyendo reuniones presenciales en la primera fase, coordinación remota y prototipado asistido por IA en la segunda, y la consolidación del diseño y producto final en la tercera entrega— se encuentra documentada en detalle en el siguiente archivo:
 
-- **Documento de descripción del proceso:** [Proceso.docx](./Proceso.docx)
+- **Documento de descripción del proceso:** [Proceso.docx](https://github.com/Ivanmagallona/App-Jur-dica-Laboral/blob/main/Tercera%20Entrega/Proceso.pdf)
 
 ### 10.2. Documentación completa
 
