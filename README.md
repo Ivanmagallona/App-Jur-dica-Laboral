@@ -1,205 +1,194 @@
 # App Jurídica Laboral
 
-## Descripción del Producto
+## Índice
 
-- **Objetivo:** Desarrollar una aplicación de software que brinde información, instrucciones y estructuras de cálculo automatizadas sobre derechos laborales, con el fin de orientar a los trabajadores en México y evitar abusos contractuales.
-- **Alcance:** El sistema abarcará el cálculo preciso de proporciones de aguinaldo, prima vacacional, diferencias entre finiquito y liquidación, la evaluación de contratos mediante cuestionarios interactivos, y la generación de documentos legales en formato PDF.
-- **Limitaciones:** La aplicación es estrictamente informativa y de orientación preventiva; no almacenará información en bases de datos externas y no sustituye el consejo formal de un abogado laboral.
-
----
-
-## ÍNDICE
-
-1. [Proceso (del 1 de septiembre hasta la conclusión del proyecto)](#1-proceso-del-1-de-septiembre-hasta-la-conclusión-del-proyecto)
-2. [Análisis (del 1 al 20 de septiembre de 2026)](#2-análisis-del-1-al-20-de-septiembre-de-2026)
-3. [Requisitos (del 20 al 30 de septiembre de 2026)](#3-requisitos-del-20-al-30-de-septiembre-de-2026)
-  - 3.1. [Requisitos Funcionales (RF)](#31-requisitos-funcionales-rf)
-    - 3.1.1. [Casos de Uso](#311-casos-de-uso)
-    - 3.1.2. [Historias de Usuario](#312-historias-de-usuario)
-  - 3.2. [Requisitos No Funcionales (RNF)](#32-requisitos-no-funcionales-rnf)
-  - 3.3. [Priorización de Requisitos](#33-priorización-de-requisitos)
-  - 3.4. [Reglas de negocio](#34-reglas-de-negocio)
-4. [Evolución de Requisitos (del 25 al 26 de octubre de 2026)](#4-evolución-de-requisitos-del-25-al-26-de-octubre-de-2026)
-  - 4.1. [Objetivo](#41-objetivo)
-  - 4.2. [Requisitos funcionales refinados](#42-requisitos-funcionales-refinados)
-  - 4.3. [Requisitos no funcionales refinados](#43-requisitos-no-funcionales-refinados)
-  - 4.4. [Reglas de negocio](#44-reglas-de-negocio)
-  - 4.5. [Priorización](#45-priorización)
-  - 4.6. [Refinamiento de Artefactos](#46-refinamiento-de-artefactos)
-    - 4.6.1. [Historias de usuario](#461-historias-de-usuario)
-    - 4.6.2. [Caso de uso general](#462-caso-de-uso-general)
-  - 4.7. [Evidencia de cambios significativos](#47-evidencia-de-cambios-significativos)
-5. [Diseño (del 26 al 27 de octubre de 2026)](#5-diseño-del-26-al-27-de-octubre-de-2026)
-6. [Construcción (del 27 al 28 de octubre de 2026)](#6-construcción-del-27-al-28-de-octubre-de-2026)
-  - 6.1. [Prompt para Frontend Web](#61-prompt-para-frontend-web)
-  - 6.2. [Prompt para creación de la Página Web](#62-prompt-para-creación-de-la-página-web)
-    - 6.2.1. [Requisitos Visuales y Guía de Estilo](#621-requisitos-visuales-y-guía-de-estilo)
-    - 6.2.2. [Estructura y Contenido (Basado en el Proyecto y la Rúbrica)](#622-estructura-y-contenido-basado-en-el-proyecto-y-la-rúbrica)
-    - 6.2.3. [Requisitos Técnicos y de Código](#623-requisitos-técnicos-y-de-código)
-  - 6.3. [Prompt para copiar y pegar en la otra IA (Versión Detallada)](#63-prompt-para-copiar-y-pegar-en-la-otra-ia)
-    - 6.3.1. [Guía de Estilos y Paleta de Colores](#631-guía-de-estilos-y-paleta-de-colores)
-    - 6.3.2. [Contenido y Estructura Semántica (`index.html`)](#632-contenido-y-estructura-semántica-indexhtml)
-    - 6.3.3. [Requisitos Técnicos y Estilos (`styles.css`)](#633-requisitos-técnicos-y-estilos-stylescss)
-    - 6.3.4. [Lógica e Interacción (`script.js`)](#634-lógica-e-interacción-scriptjs)
-  - 6.4. [Prompt para copiar y pegar en la otra IA (Modificación de Pantalla 3)](#64-prompt-para-copiar-y-pegar-en-la-otra-ia)
-    - 6.4.1. [Reestructuración de la Navegación Interna (Pestañas)](#641-reestructuración-de-la-navegación-interna-pestañas)
-    - 6.4.2. [Detalle de Elementos y Funciones por Vista](#642-detalle-de-elementos-y-funciones-por-vista)
-    - 6.4.3. [Entregables de Código](#643-entregables-de-código)
-  - 6.5. [Código generado](#65-código-generado)
-7. [Distribución de Trabajo](#7-distribución-de-trabajo)
-8. [Segundo Video](#8-segundo-video)
+1. [Descripción del producto](#1-descripción-del-producto)
+2. [Usuarios y clientes](#2-usuarios-y-clientes)
+3. [Necesidad de la aplicación y propuesta de valor](#3-necesidad-de-la-aplicación-y-propuesta-de-valor)
+4. [Innovación](#4-innovación)
+5. [Evolución de requisitos, historias de usuario y casos de uso](#5-evolución-de-requisitos-historias-de-usuario-y-casos-de-uso)
+   - 5.1. [Evolución de requisitos](#51-evolución-de-requisitos)
+   - 5.2. [Evolución de historias de usuario y casos de uso](#52-evolución-de-historias-de-usuario-y-casos-de-uso)
+6. [Evolución del diseño y prompts utilizados](#6-evolución-del-diseño-y-prompts-utilizados)
+7. [Pruebas informales y resultados](#7-pruebas-informales-y-resultados)
+8. [Producto final](#8-producto-final)
+   - 8.1. [Listado final de requerimientos](#81-listado-final-de-requerimientos)
+   - 8.2. [Diseño final](#82-diseño-final)
+   - 8.3. [Casos de uso e historias de usuario finales](#83-casos-de-uso-e-historias-de-usuario-finales)
+   - 8.4. [Producto desplegado](#84-producto-desplegado)
+9. [Videos de presentación](#9-videos-de-presentación)
+10. [Descripción del proceso, documentación y métrica de contribución](#10-descripción-del-proceso-documentación-y-métrica-de-contribución)
+    - 10.1. [Descripción del proceso](#101-descripción-del-proceso)
+    - 10.2. [Documentación completa](#102-documentación-completa)
+    - 10.3. [Métrica de contribución](#103-métrica-de-contribución)
 
 ---
 
-## 1. Proceso (del 1 de septiembre hasta la conclusión del proyecto)
+## 1. Descripción del producto
 
-Dentro de nuestro proyecto de Ingeniería de Software se siguió una metodología lineal llamada **cascada**, la cual consiste en un enfoque de gestión de proyectos lineal y secuencial donde habitualmente se siguen las siguientes fases: Requisitos / Análisis, Diseño, Implementación / Desarrollo, Verificación / Pruebas, Despliegue / Lanzamiento y Mantenimiento.
-
----
-
-## 2. Análisis (del 1 al 20 de septiembre de 2026)
-
-Antes de iniciar el desarrollo de software, es fundamental plantear la problemática a resolver. El dilema inicial planteado fue el siguiente: los estudiantes y recién egresados —en especial quienes inician su primer empleo formal— enfrentan un alto riesgo de vulnerabilidad financiera debido al desconocimiento de la legislación laboral. En lugar de obligar a los afectados a leer la extensa Ley Federal del Trabajo, los usuarios requieren una herramienta que ofrezca cálculos exactos e inmediatos y que detecte riesgos de forma interactiva. Para comprobar si esta problemática realmente existe, se llevó a cabo una encuesta dirigida a distintos egresados, cuyos resultados se detallan a continuación:
-
-![Gráfica 1. Universidad de procedencia de los encuestados](img/grafica_1_universidad.png)
-*Gráfica 1. Universidad de procedencia de los encuestados*
-
-![Gráfica 1.1. Carrera que estudian los encuestados](img/grafica_1_1_carrera.png)
-*Gráfica 1.1. Carrera que estudian los encuestados*
-
-### Bloque 1. Conocimientos Básicos y Formación Académica
-1. ¿Consideras que conoces tus derechos laborales básicos (salario justo, seguridad social, vacaciones, etc.)?
-2. ¿Consideras que durante tu trayectoria universitaria se abordaron adecuadamente los aspectos legales y administrativos de tu futura profesión?
-3. ¿Conoces el monto actual del salario mínimo legal en México?
-4. ¿Te sientes preparado(a) para negociar tus condiciones de trabajo (salario, prestaciones, jornada) ante una oferta de empleo?
-
-![Gráfica 2.0. Respuestas al bloque 1 de preguntas](img/grafica_2_0_bloque1.png)
-*Gráfica 2.0. Respuestas al bloque 1 de preguntas.*
-
-### Bloque 2. Contratos, Prestaciones y Seguridad Social
-5. ¿Identificas los elementos esenciales que deben estar estipulados en un contrato laboral formal antes de firmarlo?
-6. ¿Conoces la diferencia legal entre un contrato por tiempo determinado (por obra o proyecto) y uno indeterminado?
-7. ¿Sabrías distinguir cláusulas abusivas o ilegales dentro de un contrato laboral (por ejemplo, penalizaciones por renunciar, acuerdos desproporcionados de no competencia o firma de pagarés)?
-8. ¿Sabes distinguir entre un finiquito y una liquidación, y en qué casos corresponde cada uno?
-9. En caso de una renuncia voluntaria, ¿sabes exactamente a qué pagos o proporcionales de prestaciones tienes derecho?
-10. ¿Sabes cómo calcular matemáticamente el monto que te corresponde de aguinaldo y prima vacacional?
-11. ¿Sabes cómo verificar si tu empleador te tiene registrado ante el IMSS con tu salario real?
-12. ¿Sabes cómo consultar si tu patrón está realizando correctamente las aportaciones a tu Afore e Infonavit?
-13. ¿Sabes cuáles son las causas legales por las que un empleador puede despedirte sin responsabilidad para él (despido justificado)?
-
-![Gráfica 2.1. Respuestas al bloque 2 de preguntas](img/grafica_2_1_bloque2.png)
-*Gráfica 2.1. Respuestas al bloque 2 de preguntas.*
-
-### Bloque 3. Experiencia, Anomalías Laborales y Despido
-14. ¿Has recibido información o capacitación proactiva por parte de algún empleador sobre tus derechos laborales?
-15. En tu empleo o prácticas profesionales más recientes, ¿consideras que se respetaron plenamente tus derechos laborales?
-16. ¿Has experimentado alguna anomalía laboral (por ejemplo: pago atrasado, horas extras no pagadas o exceso de jornada) y la has dejado pasar por alto?
-17. ¿Te han obligado alguna vez a firmar una carta de renuncia o documentos en blanco como condición para contratarte o al momento de terminar la relación laboral?
-
-![Gráfica 2.2. Respuestas al bloque 3 de preguntas](img/grafica_2_2_bloque3.png)
-*Gráfica 2.2. Respuestas al bloque 3 de preguntas.*
-
-### Bloque 4. Defensa y Reclamación Legal
-18. Si te despidieran sin una causa legal justificada, ¿sabrías exactamente qué indemnizaciones te corresponden por ley?
-19. Si tus derechos laborales fueran vulnerados, ¿conoces ante qué instancias o instituciones gubernamentales debes acudir para realizar un reclamo?
-20. ¿Sabías que tienes derecho a solicitar representación legal gratuita por parte del Estado (PROFEDET o Defensoría Local) para demandar a un empleador?
-
-![Gráfica 2.3. Respuestas al bloque 4 de preguntas](img/grafica_2_3_bloque4.png)
-*Gráfica 2.3. Respuestas al bloque 4 de preguntas.*
-
-Gracias al análisis de los anteriores cuestionamientos a diferentes estudiantes concluimos que sí es necesaria la realización de un software el cual ofrezca protección legal y económica al sector de nuevos profesionistas. Por lo cual, gracias a lo anterior, pasamos a la siguiente fase: la descripción de los diferentes requisitos que tendrá nuestro software con base en las respuestas obtenidas en la encuesta.
+- **Objetivo:** Desarrollar una aplicación web que brinde información clara, guías procesales y estructuras de cálculo automatizadas sobre derechos laborales en México, con el fin de orientar a los trabajadores y prevenir abusos contractuales.
+- **Alcance:** El sistema abarca el cálculo proporcional de aguinaldo, vacaciones y prima vacacional; el comparativo detallado entre finiquito por renuncia voluntaria y liquidación por despido injustificado; la evaluación de riesgos contractuales mediante un cuestionario interactivo tipo semáforo; una guía paso a paso del procedimiento laboral mexicano; y la generación de documentos y escritos de orientación en formato PDF.
+- **Limitaciones:** La aplicación es estrictamente informativa y de orientación preventiva para agilizar trámites y consultas. No almacena información personal en bases de datos externas y **no sustituye la asesoría ni la representación formal de un abogado laboralista**.
 
 ---
 
-## 3. Requisitos (del 20 al 30 de septiembre de 2026)
+## 2. Usuarios y clientes
 
-Los requisitos que a continuación se mencionan fueron diseñados en consecuencia de la necesidad de los alumnos que contestaron la encuesta planteada, por lo cual atienden a las necesidades de egresados y estudiantes que utilizarán la app.
+El ecosistema de **App Jurídica Laboral** está diseñado para responder a las necesidades de distintos actores dentro de la relación laboral en México:
 
-### 3.1. Requisitos Funcionales (RF)
-- **RF-01 (Módulo de Cálculo):** El programa procesará los datos de entrada proporcionados por el usuario (salario, fechas de inicio y término) para calcular con exactitud la proporción de aguinaldo y prima vacacional.
-- **RF-02 (Finiquito vs. Liquidación):** El sistema ejecutará las operaciones matemáticas necesarias para calcular y desglosar la diferencia económica exacta entre una renuncia voluntaria y un despido injustificado.
-- **RF-03 (Auditor de Contratos):** El sistema proporcionará una función de cuestionario interactivo ("Semáforo de Riesgo") para analizar las respuestas del usuario y detectar anomalías contractuales o cláusulas ilegales.
-- **RF-04 (Ruta Procesal):** La aplicación integrará una característica visual que mostrará un flujograma interactivo para guiar paso a paso al usuario a través de las etapas del proceso laboral mexicano.
-- **RF-05 (Generación de Documentos):** El sistema permitirá la autocompletación algorítmica y la descarga de plantillas legales estructuradas en formato PDF.
-
-#### 3.1.1. Casos de Uso
-- **CU-01 (Calcular Prestaciones):** El usuario ingresa sus datos salariales y fechas de empleo. El sistema valida los datos, aplica las fórmulas de la ley y muestra un desglose económico detallado en pantalla.
-- **CU-02 (Auditar Contrato):** El usuario responde preguntas de opción múltiple sobre su contratación. El sistema analiza las respuestas y alerta sobre cláusulas ilegales (ej. renuncia anticipada).
-
-#### 3.1.2. Historias de Usuario
-- **HU-01:** Como recién egresado, quiero ingresar mi fecha de entrada y salida para que la app me diga exactamente cuánto me toca de finiquito.
-- **HU-02:** Como usuario sin conocimientos legales, quiero ver un diagrama paso a paso para que pueda entender cómo es un proceso de conciliación prejudicial.
-- **HU-03:** Como trabajador despedido, quiero llenar un formulario rápido para que el sistema genere un PDF de solicitud de citatorio listo para imprimir.
-
-### 3.2. Requisitos No Funcionales (RNF)
-- **RNF-01 (Privacidad y Seguridad):** El sistema no requerirá registro ni almacenará datos personales o empresariales en bases externas, ejecutando todo el procesamiento de manera local y segura.
-- **RNF-02 (Usabilidad - UX):** Siguiendo el principio de diseño "Mantenlo simple, estúpido" (KISS), la interfaz sustituirá los tecnicismos legales por un lenguaje pedagógico, garantizando un diseño sencillo e intuitivo, creado con la consciencia de que usuarios no expertos consumirán el producto.
-- **RNF-03 (Accesibilidad):** La plataforma será *Responsive* (adaptable), asegurando que funcione eficientemente en diversas máquinas reales, tanto en computadoras de escritorio como en dispositivos móviles.
-- **RNF-04 (Desempeño):** Para asegurar un funcionamiento eficiente en las operaciones críticas, los algoritmos de cálculo y la generación de documentos PDF deberán completarse en un tiempo de respuesta menor a 3 segundos.
-
-### 3.3. Priorización de Requisitos
-Para evaluar la factibilidad e importancia del proyecto, los requisitos se priorizaron utilizando el método de valor:
-- **Alta (Críticos):** Módulo de cálculo (RF-01, RF-02), Base Legal (RN-01), Privacidad de datos (RNF-01) y Descargos de responsabilidad (RN-02). Son indispensables para la primera iteración funcional.
-- **Media (Importantes):** Auditor de contratos (RF-03) y Generación de PDF (RF-05).
-- **Baja (Deseables):** Ruta Procesal (RF-04) y optimización avanzada de UX (RNF-02).
-
-### 3.4. Reglas de negocio
-- **RN-01 (Base Legal):** Debido a que un software defectuoso o impreciso puede causar graves daños en el ámbito legal o financiero del usuario, todas las fórmulas matemáticas estarán estrictamente apegadas a los parámetros vigentes de la Ley Federal del Trabajo (LFT) y la jurisprudencia de México.
-- **RN-02 (Alertas Jurídicas):** El sistema integrará obligatoriamente un "Disclaimer" (descargo de responsabilidad). Este advertirá de manera clara que los resultados generados tienen fines informativos y preventivos, y que bajo ninguna circunstancia sustituyen el consejo formal de un abogado experto.
+- **Usuarios primarios:**
+  - **Estudiantes y recién egresados:** Alumnos universitarios de último año, prestadores de servicio social y jóvenes profesionistas (en áreas como Derecho, Contaduría, Administración, Recursos Humanos o ingenierías) que se enfrentan a su primer empleo formal o practican cálculos laborales con fundamento en la Ley Federal del Trabajo (LFT).
+  - **Trabajadores:** Empleados en activo o en proceso de separación laboral que requieren calcular prestaciones, contrastar finiquito contra liquidación, auditar cláusulas abusivas y conocer la ruta para exigir sus derechos.
+- **Usuarios secundarios y potenciales:**
+  - **Abogados laboralistas:** Profesionales que buscan agilizar estimaciones numéricas preliminares y referencias rápidas de la normativa vigente.
+  - **Empresas y áreas de Recursos Humanos (RRHH):** Personal encargado de emitir finiquitos conforme a derecho y prevenir contingencias o litigios laborales.
+- **Perfiles y escenarios clave:** Jóvenes y trabajadores expuestos a riesgo económico por desinformación (firma de hojas en blanco o pagarés, salario subregistrado ante el IMSS, horas extras no pagadas o renuncias forzadas) que requieren una herramienta accesible, clara y confidencial en momentos de incertidumbre laboral.
 
 ---
 
-## 4. Evolución de Requisitos (del 25 al 26 de octubre de 2026)
+## 3. Necesidad de la aplicación y propuesta de valor
 
-### 4.1. Objetivo
-La evolución de requisitos tiene como finalidad mejorar la definición, organización, prioridad y verificabilidad de las necesidades identificadas para nuestro proyecto “App Jurídica Laboral”. La aplicación está orientada principalmente a estudiantes universitarios de último año, recién egresados y jóvenes profesionales que necesitan comprender sus derechos laborales en México.
+### Problemática identificada
 
-A partir de la especificación inicial del repositorio, se propone transformar los requisitos generales en unos específicos, medibles y comprobables mediante criterios de aceptación. Se dará prioridad a las funciones que proporcionan mayor valor al usuario: cálculo de prestaciones, comparación de finiquito y liquidación, revisión de contratos y orientación sobre procedimientos laborales.
+Los estudiantes universitarios, recién egresados y trabajadores jóvenes enfrentan una elevada vulnerabilidad financiera y legal al incorporarse al mercado laboral formal debido al desconocimiento de la legislación vigente. Consultar directamente la Ley Federal del Trabajo resulta complejo y poco práctico para personas sin formación jurídica, lo que favorece que se pasen por alto anomalías como la firma de documentos en blanco, descuentos indebidos o pagos incompletos al terminar una relación laboral.
 
-### 4.2. Requisitos funcionales refinados
+Para validar la existencia y magnitud de esta necesidad antes de diseñar la solución, el equipo realizó un análisis del problema mediante una encuesta estructurada de 20 preguntas dividida en cuatro bloques (conocimientos básicos, contratos y prestaciones, anomalías laborales y defensa legal) aplicada a estudiantes y egresados. A partir de este estudio se confirmó la necesidad real de desarrollar la herramienta y se obtuvo el siguiente documento:
 
-| ID | Requisito refinado | Prioridad |
-| :--- | :--- | :--- |
-| **RF-01** | El sistema deberá permitir ingresar los datos laborales necesarios para calcular prestaciones proporcionales, como aguinaldo y prima vacacional. | Alta |
-| **RF-02** | El sistema deberá presentar un desglose de los conceptos calculados, sus importes y los datos utilizados. | Alta |
-| **RF-03** | El sistema deberá permitir comparar un escenario de renuncia voluntaria con uno de despido, identificando los conceptos aplicables en cada escenario. | Alta |
-| **RF-04** | El sistema deberá ofrecer un cuestionario para identificar posibles riesgos en un contrato laboral y explicar las respuestas que generan alertas. | Alta |
-| **RF-05** | El sistema deberá presentar una guía visual de las etapas generales de la conciliación y del procedimiento laboral mexicano. | Alta |
-| **RF-06** | El sistema deberá permitir completar plantillas de documentos de orientación laboral y generar archivos PDF descargables. | Media |
-| **RF-07** | El sistema deberá mostrar información sobre las fuentes legales utilizadas y advertir cuando una regla requiera verificación o actualización. | Alta |
-| **RF-08** | El sistema deberá mostrar un aviso de alcance informativo y recomendar asesoría profesional cuando el caso requiera una valoración individual. | Alta |
-| **RF-09** | El sistema deberá permitir consultar las funciones principales desde una interfaz de navegación clara. | Media |
+- **Documento de análisis del problema:** [Ver Análisis del problema](./Analisis%20del%20problema.docx)
 
-### 4.3. Requisitos no funcionales refinados
+### Propuesta de valor
 
-| ID | Categoría | Requisito |
-| :--- | :--- | :--- |
-| **RNF-01** | Privacidad | El sistema no deberá transmitir datos personales o contractuales a servicios externos sin informar al usuario y contar con la autorización correspondiente. |
-| **RNF-02** | Seguridad | Los datos ingresados deberán validarse antes de realizar cálculos o generar documentos, evitando valores inválidos y errores de procesamiento. |
-| **RNF-03** | Usabilidad | Los resultados deberán utilizar lenguaje claro, etiquetas comprensibles y explicaciones de los conceptos jurídicos. |
-| **RNF-04** | Adaptabilidad | La interfaz deberá adaptarse a computadoras, tabletas y teléfonos móviles sin perder el acceso a sus funciones principales. |
-| **RNF-05** | Rendimiento | Los cálculos deberán completarse en menos de 3 segundos en el entorno de prueba definido, excluyendo servicios externos y otras operaciones que no controle el módulo. |
-| **RNF-06** | Mantenibilidad | Las fórmulas, reglas de negocio y textos legales deberán estar organizados de forma que puedan revisarse y actualizarse sin modificar innecesariamente otros módulos. |
-| **RNF-07** | Confiabilidad | El sistema deberá impedir la presentación de resultados cuando falten datos obligatorios o existan inconsistencias que afecten el cálculo. |
-| **RNF-08** | Transparencia | Cada resultado deberá distinguir entre información calculada, supuestos utilizados y orientación general; no deberá presentarse como una resolución jurídica definitiva. |
+**App Jurídica Laboral** traduce la complejidad de la Constitución (Artículo 123) y la Ley Federal del Trabajo en herramientas prácticas, transparentes y de uso inmediato:
 
-### 4.4. Reglas de negocio
-- **RN-01. Vigencia jurídica:** las fórmulas y los criterios legales deberán verificarse con la legislación mexicana vigente y las fuentes oficiales aplicables.
-- **RN-02. Datos obligatorios:** no se realizará un cálculo si faltan los datos indispensables para la operación seleccionada.
-- **RN-03. Diferenciación de escenarios:** los conceptos aplicables a una renuncia y a un despido deberán determinarse de acuerdo con los datos del caso y las reglas jurídicas correspondientes; no se asumirán automáticamente todos los conceptos posibles.
-- **RN-04. Advertencia jurídica:** los resultados serán informativos y preventivos, y no sustituirán la asesoría o consejo formal de un profesional del derecho.
-- **RN-05. Protección de información:** la información sensible de contratos y relaciones laborales deberá tratarse conforme a la política de privacidad del sistema y a las medidas de seguridad definidas.
-- **RN-06. Actualización:** cuando una disposición legal cambie, las reglas afectadas deberán revisarse antes de publicar una actualización de la aplicación.
+- **Cálculos fundamentados al instante:** Permite obtener estimaciones desglosadas de prestaciones, finiquito y liquidación en segundos, citando los artículos aplicables y los supuestos utilizados en cada operación.
+- **Prevención interactiva de abusos:** Incluye un auditor de contratos con semáforo de riesgo que alerta sobre prácticas ilícitas comunes y explica sus implicaciones legales.
+- **Orientación accionable:** Guía paso a paso por las cinco etapas del proceso laboral mexicano y permite generar formatos y escritos en PDF listos para su revisión.
+- **Privacidad total:** Funciona sin registro ni envío de datos personales o de empresas a servidores externos, eliminando el temor a represalias laborales.
 
-### 4.5. Priorización
-La prioridad se establece de acuerdo con el valor que aporta cada función al objetivo principal de la aplicación.
-- **Prioridad alta:** cálculos laborales, desglose de resultados, comparación de escenarios, alertas contractuales, orientación procesal, fuentes jurídicas y validación de datos.
-- **Prioridad media:** generación de documentos PDF y mejoras de navegación.
-- **Prioridad posterior:** funciones complementarias que no sean indispensables para completar el flujo principal.
+---
 
-### 4.6. Refinamiento de Artefactos
+## 4. Innovación
 
-#### 4.6.1. Historias de usuario
+### Contribución clara ante una necesidad identificada
+
+La contribución central de **App Jurídica Laboral** radica en atacar de forma directa una brecha real detectada en nuestra investigación de usuarios: la asimetría de información entre empleadores y jóvenes trabajadores en México. En lugar de ofrecer información legal pasiva o cálculos aislados sin contexto, la aplicación convierte la normativa laboral mexicana en un ecosistema digital preventivo, comprensible y orientado a la acción inmediata.
+
+### Diferenciación frente a propuestas existentes
+
+Las alternativas actuales en el mercado suelen dividirse en tres extremos poco prácticos para un trabajador promedio:
+
+1. **Portales gubernamentales y textos legales oficiales:** Contienen información verídica, pero extensa, técnica y fragmentada, difícil de interpretar en momentos de urgencia.
+2. **Calculadoras web genéricas:** Arrojan una cifra aproximada sin explicar de dónde sale el monto, sin distinguir adecuadamente entre renuncia y despido, sin citar fundamento legal y, en muchos casos, saturadas de publicidad o solicitudes de registro.
+3. **Despachos privados y asesorías pagadas:** Representan una barrera económica para estudiantes, recién egresados o trabajadores recién despedidos que solo necesitan un diagnóstico inicial.
+
+### ¿Qué incluye este producto que no hacen otros?
+
+- **Integración integral en un solo flujo gratuito y sin registro:** Reúne cinco herramientas complementarias en una misma plataforma —cálculo de prestaciones proporcionales, comparativo lado a lado de finiquito vs. liquidación con fechas exactas, auditor contractual con semáforo de riesgo, ruta procesal paso a paso y generador de escritos en PDF con fecha dinámica— sin exigir cuentas ni capturar datos en servidores externos.
+- **Transparencia jurídica pedagógica:** Cada monto, alerta y etapa muestra el fundamento legal exacto (Art. 123 constitucional y artículos vigentes de la LFT) traducido a lenguaje cotidiano, diferenciando claramente entre cálculo estimado, supuestos aplicados y alcance informativo.
+- **Enfoque inclusivo para estudiantes y servicio social:** Además de trabajadores, abogados y empresas, contempla explícitamente a estudiantes en servicio social o cierre de carrera como usuarios que utilizan la plataforma para formación práctica y orientación básica.
+- **Diseño validado iterativamente con usuarios reales e IA:** La interfaz se depuró a partir de pruebas reales en escritorio y dispositivos móviles, eliminando tecnicismos, botones redundantes y ambigüedades visuales bajo una estética formal y accesible.
+
+### Originalidad de la contribución
+
+La originalidad del producto no depende de una sola función aislada, sino de la **convergencia entre rigor normativo mexicano, privacidad por diseño (procesamiento local sin registro) y alfabetización legal interactiva**. Al transformar el cumplimiento de la LFT en una experiencia visual guiada que educa al usuario mientras protege su identidad y agiliza trámites reales, la aplicación logra una propuesta de alto impacto social y práctico frente a las soluciones tradicionales.
+
+---
+
+## 5. Evolución de requisitos, historias de usuario y casos de uso
+
+### 5.1. Evolución de requisitos
+
+A lo largo del desarrollo del proyecto, los requisitos funcionales y no funcionales evolucionaron de forma iterativa en tres etapas principales: una especificación inicial derivada de la encuesta de análisis (20 al 30 de septiembre de 2026), un refinamiento orientado a precisión, verificabilidad y manejo de excepciones (25 al 26 de octubre de 2026), y una consolidación final (27 al 29 de noviembre de 2026) nutrida por la retroalimentación de las pruebas con usuarios reales. En el siguiente documento se detalla paso a paso la evolución completa de los requisitos funcionales y no funcionales hasta su estado definitivo:
+
+- **Documento completo:** [Evolución de requisitos.docx](./Evoluci%C3%B3n%20de%20requisitos.docx)
+
+### 5.2. Evolución de historias de usuario y casos de uso
+
+De manera paralela al refinamiento de requisitos, las historias de usuario y los casos de uso maduraron desde definiciones breves iniciales (3 historias de usuario y 2 casos de uso básicos) hasta un conjunto estructurado de 5 historias de usuario con criterios de aceptación y manejo explícito de excepciones, junto con un caso de uso general que engloba los 6 flujos principales del sistema (`UC-01` a `UC-06`). A continuación se puede consultar el documento que registra dicha evolución:
+
+- **Documento completo:** [Evolución de historias de usuario y casos de uso.docx](./Evoluci%C3%B3n%20de%20historias%20de%20usuario%20y%20casos%20de%20uso.docx)
+
+---
+
+## 6. Evolución del diseño y prompts utilizados
+
+El diseño de la interfaz de **App Jurídica Laboral** se construyó y perfeccionó de manera progresiva con apoyo de herramientas de inteligencia artificial. Se partió de un primer prototipo web de temática oscura y azul desplegado para pruebas iniciales ([Ver prototipo inicial](https://lis-isra.github.io/App-Juridica-Laboral/)), el cual posteriormente evolucionó a través de 7 iteraciones de *prompts* basados en hallazgos de usabilidad hacia un diseño sobrio tipo despacho jurídico (oscuro, blanco hueso y acentos dorados), con navegación simplificada, nombres de módulos intuitivos y experiencia optimizada para dispositivos móviles.
+
+En los siguientes documentos se detallan tanto la evolución visual mapeada contra cada requisito como los *prompts* exactos utilizados en cada etapa:
+
+- **Evolución visual y trazabilidad con requisitos:** [Evolución del diseño.docx](./Evoluci%C3%B3n%20del%20dise%C3%B1o.docx)
+- **Historial completo de prompts utilizados:** [Prompt.docx](./Prompt.docx)
+
+---
+
+## 7. Pruebas informales y resultados
+
+Con el propósito de validar tanto el comportamiento técnico como la usabilidad real de la plataforma antes de su versión definitiva, se ejecutó una fase de pruebas informales dividida en dos etapas: primero con perfiles simulados mediante inteligencia artificial para comprobar las funciones base, y posteriormente una prueba piloto con seis participantes humanos reales mediante un instrumento estructurado de cinco tareas prácticas y escala de usabilidad.
+
+A partir de los resultados obtenidos se identificaron áreas clave de mejora —como simplificar tecnicismos legales, mejorar la claridad de los plazos de prescripción, resaltar el acceso a los módulos desde el inicio, optimizar el contraste de colores, agrandar elementos interactivos y agilizar la navegación móvil—, las cuales motivaron directamente los ajustes del diseño y requisitos finales.
+
+- **Documento de pruebas e instrumento completo:** [Pruebas informales.docx](./Pruebas%20informales.docx)
+- **Formulario de evaluación aplicado:** [Ver Google Forms de pruebas](https://docs.google.com/forms/d/e/1FAIpQLSfcFrHrATP0XqKT4FJd0Deoklghmrvq9mCwn5Y37k0OSy9zbw/viewform?usp=publish-editor)
+- **Desglose de respuestas obtenidas:** [Ver hoja de resultados en Google Sheets](https://docs.google.com/spreadsheets/d/1i0vQ9oxuS2GL0gJ7IIpb7O_f3IUUi4jFH-60mfyVV3k/edit?usp=sharing)
+
+---
+
+## 8. Producto final
+
+A continuación se presenta la consolidación final de **App Jurídica Laboral** (29 de noviembre de 2026), integrando el listado definitivo de requerimientos, la correspondencia del diseño final, los casos de uso e historias de usuario finales y el enlace a la aplicación desplegada.
+
+### 8.1. Listado final de requerimientos
+
+#### 8.1.1. Requisitos funcionales (RF)
+
+| ID | Requisito | Descripción detallada (Estado final) | Prioridad |
+| :---: | :--- | :--- | :---: |
+| **RF-01** | Cálculo de prestaciones proporcionales | Permitir al usuario ingresar datos laborales para calcular aguinaldo y prima vacacional proporcionales. | Alta |
+| **RF-02** | Desglose de cálculos | Presentar el desglose detallado de conceptos, importes y datos utilizados en cada operación. | Alta |
+| **RF-03** | Comparativa de terminación laboral | Comparar los escenarios y montos correspondientes a renuncia voluntaria contra despido. | Alta |
+| **RF-04** | Cuestionario de riesgos contractuales | Evaluar riesgos en el contrato laboral mediante un cuestionario con explicación de alertas detectadas. | Alta |
+| **RF-05** | Guía visual del procedimiento laboral | Mostrar una guía visual sobre las etapas de conciliación y el procedimiento laboral. | Alta |
+| **RF-06** | Plantillas y generación de PDF | Proveer plantillas de documentos laborales y permitir su descarga en formato PDF. | Media |
+| **RF-07** | Fuentes legales y advertencias | Incluir las referencias normativas aplicables (LFT) y advertencias de verificación de datos. | Alta |
+| **RF-08** | Alcance informativo y asesoría profesional | Mostrar en la descripción de inicio que la plataforma funciona como una herramienta de apoyo para agilizar trámites y no sustituye la asesoría de un abogado profesional. | Alta |
+| **RF-09** | Navegación clara y estructurada | Organizar la barra superior agrupando las vistas bajo el botón "Secciones" junto a "Soporte" (dividido en 3 partes), eliminando enlaces redundantes en el pie de página. | Media |
+| **RF-10** | Pantalla de inicio y perfiles de usuario | Mostrar una instrucción inicial que invite a abrir "Módulos" (eliminando el botón "Calcular Liquidación" y la franja negra inferior) y ofrecer cuatro perfiles de usuario: Trabajador, Abogado, Empresa/RRHH y Estudiantes (servicio social o egresados). | Media |
+| **RF-11** | Controles de retorno y barra superior | Eliminar el botón "Liquidación" de la barra superior y el botón duplicado "Volver al menú principal", incorporando un botón visible de "Regresar a Inicio" dentro de cada módulo. | Media |
+
+#### 8.1.2. Requisitos no funcionales (RNF)
+
+| ID | Categoría | Descripción del requisito |
+| :---: | :--- | :--- |
+| **RNF-01** | Estética y coherencia visual | El sistema deberá presentar un diseño sobrio y formal con estilo de despacho jurídico, evitando colores neón y franjas vacías. |
+| **RNF-02** | Usabilidad y claridad de navegación | La interfaz y los resultados deberán emplear lenguaje claro, etiquetas comprensibles, explicaciones de los conceptos jurídicos, botones y nombres de módulos evidentes, guías de uso claras y evitar botones duplicados. |
+| **RNF-03** | Diseño responsivo y experiencia móvil | La interfaz deberá adaptarse a computadoras, tabletas y teléfonos móviles sin perder el acceso a funciones principales, evitando desbordamientos horizontales, centrando "Secciones" y "Soporte" en escritorio y asegurando su visibilidad inmediata en dispositivos móviles. |
+| **RNF-04** | Integridad del código y claridad normativa | Las fórmulas, reglas de negocio y textos legales deberán mantenerse organizados para actualizarse sin afectar otros módulos, limitando las modificaciones en el código a lo estrictamente necesario y presentando los artículos legales de forma comprensible. |
+| **RNF-05** | Privacidad y seguridad de datos | El sistema no deberá transmitir datos personales o contractuales a servicios externos sin autorización expresa, y deberá validar todos los datos ingresados antes de calcular o generar documentos para evitar valores inválidos. |
+| **RNF-06** | Confiabilidad y transparencia | El sistema deberá impedir resultados cuando falten datos obligatorios o existan inconsistencias, distinguiendo siempre entre información calculada, supuestos y orientación general sin presentarse como resolución jurídica definitiva. |
+| **RNF-07** | Rendimiento | Los cálculos deberán completarse en menos de 3 segundos en el entorno de prueba definido, excluyendo servicios externos y operaciones fuera del control del módulo. |
+
+### 8.2. Diseño final
+
+La interfaz definitiva implementa y evidencia el cumplimiento de los requisitos establecidos en cada vista de la aplicación:
+
+- **RF-01 (Cálculo de prestaciones proporcionales):** Formulario de *Cálculo de Aguinaldo y Vacaciones* que permite ingresar sueldo mensual, días laborados en el año y días de vacaciones conforme al Art. 76 de la LFT.
+- **RF-02 (Desglose de cálculos):** Panel de resultados que presenta el total de prestaciones proporcionales y el desglose individual de salario diario, aguinaldo proporcional, vacaciones proporcionales y prima vacacional (25%), citando los artículos aplicables.
+- **RF-03 (Comparativa de terminación laboral):** Módulo *Calcular Finiquito y Liquidación Legal* con captura de fechas exactas (día/mes/año), aviso destacado de cálculo proporcional y comparativo lado a lado entre finiquito por renuncia y liquidación legal por despido injustificado, incluyendo la diferencia económica entre ambos escenarios.
+- **RF-04 (Cuestionario de riesgos contractuales):** Módulo *Revisar Riesgos de mi Contrato* con cuestionario interactivo de cinco puntos clave (documentos en blanco o pagarés, salario real vs. IMSS, jornada y horas extras, descuentos y multas, y prestaciones de ley), botones diferenciados Sí (verde) / No (rojo) y semáforo visual de riesgo con explicación jurídica.
+- **RF-05 (Guía visual del procedimiento laboral):** Módulo *Pasos para Presentar una Demanda* con secuencia interactiva numerada del Paso 01 al Paso 05 (Conciliación, Constancia, Demanda, Preliminar y Juicio), conectores visuales, plazos legales y despliegue inmediato del detalle en computadora y celular.
+- **RF-06 (Plantillas y generación de PDF):** Módulo *Crear Escritos y Formatos en PDF* con selección de plantilla, vista previa en tiempo real con la fecha actual del sistema y botón de descarga directa en formato PDF.
+- **RF-07 (Fuentes legales y advertencias):** Sección *Normativa* con los *Criterios Jurídicos de la Plataforma* (indemnización constitucional, prescripción de acciones laborales de 2 meses y secreto profesional) y apartado desplegable de fundamento legal y fórmulas basadas en el Art. 123 constitucional y la LFT.
+- **RF-08 (Alcance informativo y asesoría profesional):** Mensaje explícito en la tarjeta principal de *Inicio* que aclara que el asesor jurídico no sustituye a un abogado o asesor presencial, sino que agiliza diversos trámites.
+- **RF-09 (Navegación clara y estructurada):** Barra superior centrada y organizada bajo los rótulos **Secciones** (Inicio, Usuarios, Módulos, Normativa) y **Soporte**, eliminando franjas y enlaces redundantes en el pie de página.
+- **RF-10 (Pantalla de inicio y perfiles de usuario):** Vista inicial limpia con invitación directa a abrir *Módulos* (sin el botón redundante "Calcular Liquidación" ni la franja negra inferior) y sección de *Usuarios* con los cuatro perfiles: Trabajador, Abogado, Empresa/RRHH y Estudiantes (servicio social y egresados).
+- **RF-11 (Controles de retorno y barra superior):** Eliminación del botón "Liquidación" en la barra superior y del botón duplicado "Volver al menú principal", incorporando controles visibles de **Regresar a Inicio** y **Regresar a Módulos** dentro de cada vista.
+- **RNF-03 (Diseño responsivo y experiencia móvil):** Adaptación completa para teléfonos móviles, tabletas y escritorio sin desbordamientos horizontales, con menú hamburguesa estructurado en *Secciones* y *Soporte*, tarjetas numeradas de módulos fáciles de distinguir y vista inmediata de cada etapa procesal en pantalla pequeña.
+
+### 8.3. Casos de uso e historias de usuario finales
+
+Estos artefactos representan las funcionalidades principales del sistema y describen las necesidades que busca satisfacer para los usuarios. Las historias de usuario incluyen sus respectivos criterios de aceptación y excepciones, con el propósito de establecer las condiciones que debe cumplir el sistema y el comportamiento esperado ante situaciones que puedan impedir completar una operación.
+
+#### 8.3.1. Historias de usuario finales
 
 **HU-01. Calcular prestaciones laborales**
 - **Historia:** Como joven profesionista, quiero ingresar mis datos laborales para conocer una estimación de las prestaciones que me corresponden.
@@ -259,235 +248,72 @@ La prioridad se establece de acuerdo con el valor que aporta cada función al ob
 - **Excepciones:**
   - Si faltan datos obligatorios, no se genera el documento hasta completarlos.
   - Si ocurre un error durante la generación, se muestra un mensaje y se permite intentar nuevamente.
-  - El documento indica, cuando corresponda, que es un modelo orientativo y no un documento validado para cualquier situación jurídica.
+  - El documento indica, cuando corresponda, que es un modelo orientativo y no un documento válido para cualquier situación jurídica.
 
-#### 4.6.2. Caso de uso general
-- **Actor principal:** usuario de la aplicación.
-- **Actores externos potenciales:** fuentes oficiales de información jurídica, cuando la función correspondiente las consulte.
+#### 8.3.2. Caso de uso general
+
+- **Nombre:** Uso general de la aplicación Jurídica Laboral.
+- **Actor principal:** Usuario de la aplicación.
+- **Actores externos potenciales:** Fuentes oficiales de información jurídica, cuando la función correspondiente las consulte.
 - **Casos de uso principales:**
-  - **UC-01:** Calcular prestaciones laborales.
-  - **UC-02:** Comparar finiquito y liquidación.
-  - **UC-03:** Evaluar riesgos contractuales.
-  - **UC-04:** Consultar la ruta procesal.
-  - **UC-05:** Generar y descargar documentos.
-  - **UC-06:** Consultar fuentes y advertencias jurídicas.
-- **Precondición general:** el usuario ha abierto la aplicación y accede a la función que desea utilizar.
-- **Postcondición general:** el sistema presenta el resultado, la guía o el documento solicitado, o informa claramente por qué no pudo completar la operación.
 
-### 4.7. Evidencia de cambios significativos
+| Identificador | Caso de uso | Descripción |
+| :---: | :--- | :--- |
+| **UC-01** | Calcular prestaciones laborales | Permitir ingresar datos laborales y obtener una estimación de prestaciones. |
+| **UC-02** | Comparar finiquito y liquidación | Permite comparar los escenarios de renuncia voluntaria y despido. |
+| **UC-03** | Evaluar riesgos contractuales | Permite responder un cuestionario para identificar posibles riesgos en un contrato laboral. |
+| **UC-04** | Consultar la ruta procesal | Permite consultar las etapas generales de un procedimiento laboral. |
+| **UC-05** | Generar y descargar documentos | Permite completar plantillas y obtener documentos en un formato PDF. |
+| **UC-06** | Consultar fuentes y advertencias jurídicas | Permite revisar referencias legales y advertencias relacionadas con la información presentada. |
 
-#### Comparación entre la especificación inicial y la propuesta refinada
+#### 8.3.3. Diagrama de casos de uso
 
-| Aspecto | Especificación inicial | Propuesta refinada |
-| :--- | :--- | :--- |
-| **Cálculos laborales** | Define qué prestaciones calcular. | Especifica entradas, desglose de resultados y validaciones. |
-| **Finiquito y liquidación** | Solicita calcular la diferencia económica. | Define comparación de escenarios, conceptos aplicables y manejo de información insuficiente. |
-| **Auditoría de contratos** | Propone un cuestionario tipo semáforo. | Propone un cuestionario tipo semáforo con explicación de alertas. |
-| **Ruta procesal** | Propone un flujograma interactivo. | Define orden, explicación de etapas y tratamiento de excepciones. |
-| **Documentos PDF** | Solicita autocompletar y descargar plantillas. | Añade revisión previa, validación de campos y manejo de errores. |
-| **Requisitos no funcionales** | Establece privacidad, usabilidad, adaptabilidad y rendimiento. | Propone condiciones verificables de seguridad, confiabilidad, transparencia y mantenimiento. |
-| **Priorización** | No presenta una matriz explícita de prioridades en la lista inicial. | Clasifica los requisitos según el valor que aportan al objetivo principal. |
-| **Verificación** | Los requisitos se describen principalmente como capacidades generales. | Cada historia de usuario incluye criterios de aceptación y excepciones. |
+![Diagrama de casos de uso](img/diagrama_casos_de_uso.png)
 
-#### Registro de cambios
+### 8.4. Producto desplegado
 
-| Cambio | Modificación propuesta | Justificación |
-| :--- | :--- | :--- |
-| **CAM-01** | Incorporar criterios de aceptación a los requisitos funcionales. | Facilitar la comprobación de que cada función satisface la necesidad del usuario. |
-| **CAM-02** | Añadir validaciones y manejo de datos incompletos. | Evitar resultados incorrectos por entradas inválidas. |
-| **CAM-03** | Refinar el módulo de comparación de escenarios laborales. | Evitar asumir que todos los conceptos son aplicables a cualquier separación laboral. |
-| **CAM-04** | Incluir excepciones en el cuestionario contractual y la ruta procesal. | Representar situaciones que requieren confirmación o revisión individual. |
-| **CAM-05** | Definir prioridades explícitas. | Orientar el desarrollo hacia las funciones de mayor valor. |
-| **CAM-06** | Incorporar requisitos de transparencia y seguimiento jurídico. | Facilitar que el usuario comprenda el origen y los límites de los resultados. |
+A continuación se encuentra el acceso directo a la aplicación final desplegada, desarrollada con base en la evolución del diseño y en cada uno de los requisitos consolidados:
+
+- **Aplicación web en línea:** [Abrir App Jurídica Laboral](https://appjuridicalaborapruebas.netlify.app/#inicio)
 
 ---
 
-## 5. Diseño (del 26 al 27 de octubre de 2026)
+## 9. Videos de presentación
 
-El diseño del software se elaboró con el apoyo de herramientas de IA. En la siguiente sección, se muestra un boceto de nuestro software:
+Registro audiovisual del avance y evolución del proyecto a lo largo de las tres entregas de la asignatura:
 
-![Vista Principal - App Jurídica Laboral](img/diseno_inicio.png)
-
-![Módulos Especializados](img/diseno_modulos.png)
-- **RF-09:** El sistema deberá permitir consultar las funciones principales desde una interfaz de navegación clara.
-
-![Perfiles de Usuario y Ecosistema](img/diseno_perfiles.png)
-- **RF-08:** El sistema deberá mostrar un aviso de alcance informativo y recomendar asesoría profesional cuando el caso requiera una valoración individual.
-
-![Criterios Jurídicos de la Plataforma](img/diseno_criterios.png)
-- **RF-07:** El sistema deberá mostrar información sobre las fuentes legales utilizadas y advertir cuando una regla requiera verificación o actualización.
-
-![Módulo de Cálculo de Aguinaldo y Vacaciones](img/diseno_calculo.png)
-- **RF-01:** El sistema deberá permitir ingresar los datos laborales necesarios para calcular prestaciones proporcionales, como aguinaldo y prima vacacional.
-- **RF-02:** El sistema deberá presentar un desglose de los conceptos calculados, sus importes y los datos utilizados.
-
-![Comparador Finiquito vs Liquidación Legal](img/diseno_comparador.png)
-- **RF-03:** El sistema deberá permitir comparar un escenario de renuncia voluntaria con uno de despido, identificando los conceptos aplicables en cada escenario.
-
-![Cuestionario Rápido de Riesgo y Semáforo](img/diseno_auditor.png)
-- **RF-04:** El sistema deberá ofrecer un cuestionario para identificar posibles riesgos en un contrato laboral y explicar las respuestas que generan alertas.
-
-![Ruta Procesal - Conciliación Prejudicial](img/diseno_ruta.png)
-- **RF-05:** El sistema deberá presentar una guía visual de las etapas generales de la conciliación y del procedimiento laboral mexicano.
-
-![Generador de Formatos y Vista Previa PDF](img/diseno_documentos.png)
-- **RF-06:** El sistema deberá permitir completar plantillas de documentos de orientación laboral y generar archivos PDF descargables.
+- **Entrega 1 (Video):** [Ver Primer Video: Primera Entrega](URL_DEL_VIDEO_ENTREGA_1)
+- **Entrega 2 (Video):** [Ver Segundo Video: App jurídica laboral pt2](https://www.youtube.com/watch?v=xkm3KwGPr3c)
+- **Entrega 3 (Video):** [Ver Tercer Video: Entrega Final](URL_DEL_VIDEO_ENTREGA_3)
 
 ---
 
-## 6. Construcción (del 27 al 28 de octubre de 2026)
+## 10. Descripción del proceso, documentación y métrica de contribución
 
-La construcción del software se realizó mediante inteligencia artificial, por lo cual se utilizaron diferentes prompts para hacer realidad el diseño anterior.
+### 10.1. Descripción del proceso
 
-### 6.1. Prompt para Frontend Web
-- **Enlace de sesión:** [https://gemini.google.com/app/0926869e17b797de](https://gemini.google.com/app/0926869e17b797de)
-- **User prompt:**
-  > Te estoy compartiendo un PDF que contiene una imagen de GitHub en la cual aparecen todos los detalles de mi proyecto y otra imagen en la cual aparece una tabla rúbrica la cual debo cumplir. En la captura de GitHub considera solo los puntos del índice 1, 2, 3, 4, 5, 6, 7 y 8. Genera un prompt para crear una página web con HTML, CSS y JS y recrear el frontend no funcional pero que en diseño cumpla con los requisitos establecidos. Quiero que la paleta de colores (Te los doy en código HEX) sea "0A0C14" para el fondo, "436094" para botones y menús y "FFFFFF" para las letras. Procura que la entrega no sea en un solo archivo, sino que estén separados para mantener una buena organización.
-- **Response:**
-  > Aquí tienes el prompt detallado diseñado para que una IA de generación de código o un desarrollador frontend cree la interfaz web no funcional de la App Jurídica Laboral, cumpliendo exactamente con los componentes del repositorio GitHub, la rúbrica de diseño y la paleta de colores especificada.
+El desarrollo del proyecto se estructuró bajo un enfoque de **cascada con retroalimentación por entregas**, transitando de forma ordenada por análisis del problema, ingeniería de requisitos, diseño, construcción, pruebas informales y despliegue. La evolución organizativa del equipo a través de las tres entregas —incluyendo reuniones presenciales en la primera fase, coordinación remota y prototipado asistido por IA en la segunda, y la consolidación del diseño y producto final en la tercera entrega— se encuentra documentada en detalle en el siguiente archivo:
 
-### 6.2. Prompt para creación de la Página Web
-Actúa como un Diseñador UI/UX y Desarrollador Frontend Senior. Necesito que crees el prototipo no funcional de la aplicación; el prototipo debe estructurarse en **tres archivos independientes** (`index.html`, `styles.css` y `script.js`).
+- **Documento de descripción del proceso:** [Proceso.docx](./Proceso.docx)
 
-#### 6.2.1. Requisitos Visuales y Guía de Estilo
-- **Paleta de Colores Exclusiva:**
-  - **Fondo de la aplicación:** `#0A0C14` (Azul muy oscuro / casi negro).
-  - **Botones, menús de navegación, tarjetas activas y elementos destacados:** `#436094` (Azul medio).
-  - **Tipografía y texto:** `#FFFFFF` (Blanco puro para asegurar contraste).
-- **Estilo:** Diseño moderno, limpio, profesional, acorde a un sistema jurídico laboral legal.
+### 10.2. Documentación completa
 
-#### 6.2.2. Estructura y Contenido (Basado en el Proyecto y la Rúbrica)
-La interfaz debe reflejar fielmente las secciones 1 a 8 del repositorio del proyecto y cumplir con lo siguiente. El archivo `index.html` debe estructurarse en las siguientes secciones principales:
+Toda la trazabilidad histórica del proyecto (encuesta de análisis, las tres evoluciones de requisitos, el historial íntegro de *prompts*, capturas comparativas del diseño, resultados de pruebas informales y especificaciones finales en un documento consolidado de más de 54 páginas) puede consultarse en el documento compartido oficial:
 
-1. **Navegación Principal (Navbar & Header):**
-  - Logotipo y título: **App Jurídica Laboral**.
-  - Menú interactivo estilizado con el color `#436094`:
-    - Inicio / Descripción
-    - Usuarios y Contexto
-    - Requisitos y Casos de Uso
-    - Reglas de Negocio
-    - Simulador / Demo Interactiva
-2. **Sección 1: Descripción del Producto y Justificación (Puntos 1 y 3 del índice):**
-  - Panel de bienvenida con la propuesta de valor y la necesidad de la aplicación.
-  - Tarjetas informativas resumen sobre el impacto de la herramienta.
-3. **Sección 2: Usuarios, Cliente y Contexto (Puntos 2 y 4 del índice):**
-  - Visualización de los perfiles de usuario objetivos (Ej. Abogados, Trabajadores, Empleadores) y el contexto.
-4. **Sección 3: Requisitos Funcionales (RF), Historias y Casos de Uso (Punto 5 del índice):**
-  - Tablas o tarjetas interactivas que muestren los Requisitos Funcionales (RF) y las Historias de Usuario.
-5. **Sección 4: Requisitos No Funcionales (RNF), Priorización y Reglas de Negocio (Puntos 6, 7 y 8 del índice):**
-  - Panel que organice los RNF, la matriz de priorización de requisitos y el listado de Reglas de Negocio.
-6. **Sección 5: Simulación de Tarea Específica / Validación de Interfaz (Cumplimiento de Rúbrica):**
-  - Un módulo simulador interactivo de una tarea clave (por ejemplo: la consulta o gestión de un caso laboral).
+- **Documentación integral del proyecto:** [Ver Documentación completa en Google Docs](https://docs.google.com/document/d/1R3ZZ8NRhV5jn4hwPAu6Uwv-68MCgL0dbiPWjk35EVh8/edit?tab=t.0)
 
-#### 6.2.3. Requisitos Técnicos y de Código
-- **HTML (`index.html`):** Uso estricto de HTML5 semántico (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`).
-- **CSS (`styles.css`):**
-  - Uso de CSS Grid y Flexbox para maquetación responsiva.
-  - Variables CSS definidas en `:root` para los colores `#0A0C14`, `#436094` y `#FFFFFF`.
-  - Transiciones suaves en botones e interactividad `:hover`.
-- **JavaScript (`script.js`):**
-  - Control de pestañas/secciones activas al navegar.
-  - Simulación de interacción en el módulo de tareas (ej. al hacer clic en un botón "Simular Proceso", desplegar resultados).
+### 10.3. Métrica de contribución
 
-Por favor, entrega la respuesta dividida claramente en tres bloques de código separados:
-1. `index.html`
-2. `styles.css`
-3. `script.js`
-
----
-
-- **User prompt:**
-  > Vuelve a hacer el prompt. Recuerda que la otra IA no tiene acceso al PDF que te compartí, así que tienes que especificarle con mucho detalle lo que debe de hacer.
-- **Response:**
-  > Aquí tienes el prompt ampliado y autosuficiente para compartir con la otra IA. Dado que no tiene acceso al documento original, este prompt le proporciona todo el texto, contexto, datos ficticios realistas del ámbito jurídico-laboral, guía visual y la lógica interactiva exacta para cumplir con las secciones 1 a 8 del repositorio y los criterios de la rúbrica.
-
-### 6.3. Prompt para copiar y pegar en la otra IA
-Actúa como un Desarrollador Web Frontend Senior y Diseñador UI/UX. Necesito que generes el código de un prototipo web interactivo. Debes entregar la solución estrictamente organizada en tres archivos separados:
-1. `index.html` (Estructura semántica)
-2. `styles.css` (Diseño responsivo y estilos)
-3. `script.js` (Interactividad de navegación y simulación)
-
-#### 6.3.1. Guía de Estilos y Paleta de Colores
-Aplica de forma estricta la siguiente paleta de colores mediante variables CSS (`:root`):
-- **Fondo principal de la app:** `#0A0C14` (Azul/negro muy oscuro).
-- **Botones, menús, tarjetas activas y elementos destacados:** `#436094` (Azul medio).
-- **Texto, iconos y bordes destacados:** `#FFFFFF` (Blanco puro para máximo contraste).
-- **Estilo General:** Diseño moderno con tema oscuro (Dark Mode), bordes ligeramente redondeados (`border-radius`).
-
-#### 6.3.2. Contenido y Estructura Semántica (`index.html`)
-El sitio debe estar dividido en secciones visualmente claras que representen la documentación y prototipo del sistema:
-
-- **A. Encabezado y Navegación Header (`<header>`, `<nav>`)**
-  - **Logo/Título:** App Jurídica Laboral
-  - **Menú de navegación interactivo (links a las secciones):**
-    1. Inicio / Descripción
-    2. Usuarios y Contexto
-    3. Requisitos (RF / RNF)
-    4. Reglas de Negocio
-    5. Simulador de Tarea (Demo)
-- **Sección 1: Descripción del Producto y Justificación**
-  - **1. Descripción del Producto:** Presenta la "App Jurídica Laboral" como una solución integral que digitaliza el cálculo y orientación laboral.
-  - **3. Necesidad de la Aplicación y Propuesta de Valor:**
-    - *Problema:* Desconocimiento de derechos laborales, cálculos complejos de liquidación e ineficiencia en la revisión de contratos.
-    - *Propuesta de Valor:* Transparencia en el cálculo de prestaciones, acceso rápido a asesoría legal y auditoría preventiva.
-- **Sección 2: Usuarios, Cliente y Contexto**
-  - **2. Usuarios y Cliente:** Muestra en formato de tarjetas los perfiles clave:
-    - *Trabajador / Empleado:* Consulta de derechos, liquidaciones e historial de faltas.
-    - *Abogado Laboralista:* Gestión de causas, cálculo automático de finiquitos y agenda de audiencias.
-    - *Empleador / RRHH:* Registro de contratos, cálculo de finiquitos y prevención de litigios.
-  - **4. Contexto y Elicitación de Requisitos:** Muestra un resumen del origen de las necesidades (entrevistas y encuestas).
-- **Sección 3: Requisitos Funcionales y No Funcionales**
-  - **5. Requisitos Funcionales (RF) y Casos de Uso:** Muestra una tabla o lista de historias de usuario:
-    - *RF-01:* Calculadora de Liquidaciones y Finiquitos.
-    - *RF-02:* Gestor de Expedientes Laborales.
-    - *RF-03:* Generador de Notificaciones de Despido/Renuncia.
-    - *RF-04:* Sistema de Citas y Asesorías.
-  - **6. Requisitos No Funcionales (RNF):** Tarjetas con estándares de Seguridad (Encriptado de datos sensibles), Usabilidad, etc.
-  - **7. Priorización de Requisitos:** Tabla formateada organizando los RF por prioridad (Alta, Media, Baja).
-- **Sección 4: Reglas de Negocio**
-  - **8. Reglas de Negocio (RN):** Lista de normas legales integradas en la app:
-    - *RN-01:* El cálculo de indemnización por despido injustificado equivale a 90 días de salario integrado más 20 días por año.
-    - *RN-02:* Las solicitudes de asesoría deben prescribir o archivarse tras 60 días de inactividad.
-    - *RN-03:* La información del trabajador está protegida bajo secreto profesional y leyes de protección de datos.
-- **Sección 5: Módulo Interactivo de Simulación de Tarea**
-  - Crea una interfaz de **"Simulador de Cálculo de Liquidación Laboral"**:
-    - Un formulario con campos de entrada: Salario mensual, Años trabajados, Motivo de salida (Despido Injustificado / Renuncia).
-    - Un botón estilizado (`#436094`) que diga "Calcular Estimación".
-    - Un contenedor visual donde se muestren los resultados tabulados simulados al presionar el botón.
-- **G. Pie de Página (`<footer>`)**
-  - Derechos reservados "App Jurídica Laboral", enlaces de contacto y estado del sistema (Prototipo Frontend No Funcional).
-
-#### 6.3.3. Requisitos Técnicos y Estilos (`styles.css`)
-- Define las variables CSS para los colores exigidos:
-
-```css
-:root {
-  --bg-color: #0A0C14;
-  --accent-color: #436094;
-  --text-color: #FFFFFF;
-}
-```
-
----
-
-## 7. Distribución de Trabajo
+A continuación se presenta la distribución de actividades y porcentajes de contribución del equipo:
 
 | No. | Integrante | Actividad | Porcentaje de trabajo |
 | :---: | :--- | :--- | :---: |
-| 1 | Emilo Leandro González Martín | Introducción y objeto del refinamiento | 12.5% |
+| 1 | Emilio Leandro González Martín | Introducción y objeto del refinamiento | 12.5% |
 | 2 | Elberth Alberto Ek Cetz | Refinamiento de requisitos funcionales | 12.5% |
-| 3 | Osvaldo Francisco Solis Medina | Requisitos No funcionales de negocio | 12.5% |
-| 4 | Roberto Quintal Martinez | Historias de usuarios y criterios de aceptación | 12.5% |
+| 3 | Osvaldo Francisco Solis Medina | Requisitos no funcionales y de negocio | 12.5% |
+| 4 | Roberto Quintal Martínez | Historias de usuario y criterios de aceptación | 12.5% |
 | 5 | Abraham Isai Caamal Hau | Matriz de priorización | 12.5% |
 | 6 | Israel Vázquez Cortazar | Evaluación del diseño – navegación y estructura | 12.5% |
-| 7 | Iván Leonardo Magallón Arias | Evolución del diseño – experiencia de usuario | 12.5% |
-| 8 | Basilio Medina Mauro | Edición del video | 12.5% |
+| 7 | Iván Leonardo Magallón Arias | Evolución del diseño – experiencia de usuario y gestión del repositorio | 12.5% |
+| 8 | Basilio Medina Mauro | Edición de video y documentación del producto | 12.5% |
 | | **Total** | | **100%** |
-
----
-
-## 8. Segundo Video
-
-Enlace al video con los cambios en los requisitos, el diseño y el prototipo del software:
-
-- [Ver Segundo Video: App jurídica laboral pt2](https://www.youtube.com/watch?v=xkm3KwGPr3c)
