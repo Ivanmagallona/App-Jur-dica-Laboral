@@ -282,7 +282,7 @@ A continuación se encuentra el acceso directo a la aplicación final desplegada
 
 Registro audiovisual del avance y evolución del proyecto a lo largo de las tres entregas de la asignatura:
 
-- **Entrega 1 (Video):** [Ver Primer Video: Primera Entrega](URL_DEL_VIDEO_ENTREGA_1)
+- **Entrega 1 (Video):** [Ver Primer Video: Primera Entrega](https://www.youtube.com/watch?v=jNzzQemtiDM)
 - **Entrega 2 (Video):** [Ver Segundo Video: App jurídica laboral pt2](https://www.youtube.com/watch?v=xkm3KwGPr3c)
 - **Entrega 3 (Video):** [Ver Tercer Video: Entrega Final](URL_DEL_VIDEO_ENTREGA_3)
 
@@ -308,12 +308,11 @@ A continuación se presenta la distribución de actividades y porcentajes de con
 
 | No. | Integrante | Actividad | Porcentaje de trabajo |
 | :---: | :--- | :--- | :---: |
-| 1 | Emilio Leandro González Martín | Introducción y objeto del refinamiento | 12.5% |
-| 2 | Elberth Alberto Ek Cetz | Refinamiento de requisitos funcionales | 12.5% |
-| 3 | Osvaldo Francisco Solis Medina | Requisitos no funcionales y de negocio | 12.5% |
-| 4 | Roberto Quintal Martínez | Historias de usuario y criterios de aceptación | 12.5% |
-| 5 | Abraham Isai Caamal Hau | Matriz de priorización | 12.5% |
-| 6 | Israel Vázquez Cortazar | Evaluación del diseño – navegación y estructura | 12.5% |
-| 7 | Iván Leonardo Magallón Arias | Evolución del diseño – experiencia de usuario y gestión del repositorio | 12.5% |
-| 8 | Basilio Medina Mauro | Edición de video y documentación del producto | 12.5% |
+| 1 | Emilio Leandro González Martín | Introducción y objeto del refinamiento | 14.3% |
+| 2 | Elberth Alberto Ek Cetz | Refinamiento de requisitos funcionales | 14.3% |
+| 3 | Osvaldo Francisco Solis Medina | Requisitos no funcionales y de negocio | 14.3% |
+| 4 | Roberto Quintal Martínez | Historias de usuario y criterios de aceptación | 14.3% |
+| 5 | Israel Vázquez Cortazar | Edición de video y documentación del producto | 14.3% |
+| 6 | Iván Leonardo Magallón Arias | Evolución del diseño – experiencia de usuario y gestión del repositorio | 14.3% |
+| 7 | Basilio Medina Mauro | Evaluación del diseño, navegación y estructura - Matriz de priorización | 14.3% |
 | | **Total** | | **100%** |
