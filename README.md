@@ -280,7 +280,7 @@ Registro audiovisual del avance y evolución del proyecto a lo largo de las tres
 
 - **Entrega 1 (Video):** [Ver Primer Video: Primera Entrega](https://www.youtube.com/watch?v=jNzzQemtiDM)
 - **Entrega 2 (Video):** [Ver Segundo Video: App jurídica laboral pt2](https://www.youtube.com/watch?v=xkm3KwGPr3c)
-- **Entrega 3 (Video):** [Ver Tercer Video: Entrega Final](URL_DEL_VIDEO_ENTREGA_3)
+- **Entrega 3 (Video):** [Ver Tercer Video: Entrega Final](https://youtu.be/_nlJj2MTKJI)
 
 ---
 
