@@ -266,10 +266,6 @@ Estos artefactos representan las funcionalidades principales del sistema y descr
 | **UC-05** | Generar y descargar documentos | Permite completar plantillas y obtener documentos en un formato PDF. |
 | **UC-06** | Consultar fuentes y advertencias jurídicas | Permite revisar referencias legales y advertencias relacionadas con la información presentada. |
 
-#### 8.3.3. Diagrama de casos de uso
-
-![Diagrama de casos de uso](img/diagrama_casos_de_uso.png)
-
 ### 8.4. Producto desplegado
 
 A continuación se encuentra el acceso directo a la aplicación final desplegada, desarrollada con base en la evolución del diseño y en cada uno de los requisitos consolidados:
